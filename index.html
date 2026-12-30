@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; img-src 'self' data:">
+<title>Mijn uren</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mijn uren">
+<meta name="theme-color" content="#7f0909">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="view"></main>
+<nav id="tabs" aria-label="Hoofdmenu"></nav>
+<div id="sheet-wrap" hidden><div id="sheet" role="dialog" aria-modal="true" aria-label="Dag registreren"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="import" accept=".json,application/json" hidden>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
